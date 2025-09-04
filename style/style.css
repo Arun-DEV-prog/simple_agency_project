@@ -1,0 +1,162 @@
+
+.syne-font {
+  font-family: "Syne", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+.inter-font{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+#header{
+     background-color: black;
+     padding: 10px;
+     
+     
+}
+.btn{
+     padding: 20px 35px 20px 35px;
+     font-size: 1.4rem;
+     text-align: center;
+     border-radius: 40px;
+     margin-top: 40px;
+    background-color: #bff747;
+
+}
+a{
+     text-decoration: none;
+}
+.nav{
+     display: flex;
+     justify-content: space-between;
+     
+
+}
+#nav_menu{
+     display: flex;
+     justify-content: space-between;
+     gap: 4rem;
+
+}
+
+#nav_menu li a{
+     color: white;
+     font-size: 1.5rem;
+}
+#logo{
+     font-size: 2rem;
+     color: white;
+}
+
+
+/* main hero */
+.hero{
+    padding: 20px;
+    background-color: black;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+      justify-content: space-between;
+}
+.content{
+    color: white;
+     display: flex;
+     flex-direction: column;
+      margin-left: 40px;
+    width:500px ;
+    align-items: center;
+ 
+}
+.hero_img{
+ width: 500px;
+
+}
+.hero_img img{
+     border: 7px solid white;
+    width: 400px;
+      display: block;
+      margin: 50px auto;
+      border-radius: 10px;
+
+
+      animation: fadeSlide 3s ease-in-out infinite alternate;
+
+    
+      transition: transform 0.4s ease;
+ 
+}
+    @keyframes fadeSlide {
+      0% {
+        opacity: 0.2;
+        transform: translatey(-50px);
+      }
+      50% {
+        opacity: 1;
+        transform: translateX(0);
+      }
+      100% {
+        opacity: 0.2;
+        transform: translateY(50px);
+      }
+    }
+   
+    
+.icon_call{
+     color:white;
+     margin-left: 10px;
+     background-color:black;
+     padding: 10px 10px;
+     border-radius: 100%;
+
+}
+/* card hading */
+.card_heading{
+  text-align: center;
+  font-size: 4rem;
+  margin-top: 100px;
+  margin-bottom: 80px;
+}
+
+/* card_container */
+.card_container{
+      display: grid;
+      grid-template-columns: repeat(2, 1fr); /* 2 columns */
+      gap: 50px; /* space between cards */
+      max-width: 1000px;
+      margin: auto;
+}
+.card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      border: 3px solid black;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.8);
+      text-align: center;
+     transition: transform 0.3s ease, background-color 0.3s ease
+    }
+
+  .card:hover {
+      transform: translateY(-5px); 
+      background-color: #bff747;
+     
+      
+    }
+
+    .card h1 {
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .card p {
+      color: #666;
+      font-size: 20px;
+    }
+
+    .card i{
+        font-size: 30px;
+    }
